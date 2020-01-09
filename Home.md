@@ -50,12 +50,6 @@ This Wiki is created to document the concept and the implementation of Zooid Eng
 5. Demo
    * [[SceneViewer]]
    * [[Animation Demo]]
-
-# References
-* Gregory, Jason. Game Engine Architecture. Second Edition. CRC Press, 2014
-* Deloura, Mark. Game Programming Gems. Charles River Media, 2000
-* Deloura, Mark. Game Programming Gems 2. Charles River Media, 2001
-* Watt, Alan. 3D Computer Graphics. Third Edition. Addison-Wesley, 2000
-* Learn OpenGL https://learnopengl.com/
+6. [[References]]
 
 
