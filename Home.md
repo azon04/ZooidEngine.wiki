@@ -35,7 +35,7 @@ This Wiki is created to document the concept and the implementation of Zooid Eng
      * [[Skybox]]
      * [[Font Rendering]]
    * [[Input Manager]]
-   * [[Game Components System|Game Components]
+   * [[Game Components System|Game Components]]
      * [[SceneComponent]]
      * [[RenderComponent]]
    * [[Physics Interfacing]]
